@@ -1,0 +1,56 @@
+2026-07-12 12:11:47,836 | INFO | Jarvis Started
+2026-07-12 12:12:20,151 | INFO | User: открой калькулятор
+2026-07-12 12:12:20,161 | INFO | Открываю калькулятор.
+2026-07-12 12:12:28,417 | INFO | User: открой block
+2026-07-12 12:12:28,418 | INFO | AFC is enabled with max remote calls: 10.
+2026-07-12 12:12:29,200 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-07-12 12:12:29,202 | INFO | AI Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}
+2026-07-12 12:12:34,291 | INFO | User: открой block
+2026-07-12 12:12:34,291 | INFO | AFC is enabled with max remote calls: 10.
+2026-07-12 12:12:34,952 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-07-12 12:12:34,954 | INFO | AI Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}
+2026-07-12 12:12:53,623 | INFO | User: открой блокнот
+2026-07-12 12:12:53,766 | INFO | Открываю блокнот.
+2026-07-12 12:12:58,481 | INFO | User: открой блокнот
+2026-07-12 12:12:58,504 | INFO | Открываю блокнот.
+2026-07-12 12:13:07,256 | INFO | User: который час
+2026-07-12 12:13:07,256 | INFO | Сейчас 12:13
+2026-07-12 12:13:29,196 | INFO | User: открой youtube
+2026-07-12 12:13:29,197 | INFO | AFC is enabled with max remote calls: 10.
+2026-07-12 12:13:29,798 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-07-12 12:13:29,799 | INFO | AI Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}
+2026-07-12 12:13:52,900 | INFO | User: привет
+2026-07-12 12:13:52,901 | INFO | AFC is enabled with max remote calls: 10.
+2026-07-12 12:13:53,496 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-07-12 12:13:53,507 | INFO | AI Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}
+2026-07-12 12:15:55,941 | INFO | Jarvis Started
+2026-07-12 12:16:01,736 | INFO | User: открой youtube
+2026-07-12 12:16:01,736 | INFO | AFC is enabled with max remote calls: 10.
+2026-07-12 12:16:02,267 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-07-12 12:16:02,269 | INFO | AI Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}
+2026-07-12 12:16:10,821 | INFO | User: открой youtube
+2026-07-12 12:16:10,822 | INFO | AFC is enabled with max remote calls: 10.
+2026-07-12 12:16:11,513 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-07-12 12:16:11,515 | INFO | AI Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}
+2026-07-12 12:16:21,987 | INFO | User: открой youtube
+2026-07-12 12:16:21,988 | INFO | AFC is enabled with max remote calls: 10.
+2026-07-12 12:16:22,568 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-07-12 12:16:22,570 | INFO | AI Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}
+2026-07-13 18:48:48,590 | INFO | Jarvis Started
+2026-07-13 18:50:37,473 | INFO | Jarvis Started
+2026-07-13 18:50:43,734 | INFO | User: джарвис открой калькулятор
+2026-07-13 18:50:43,740 | INFO | Открываю калькулятор.
+2026-07-13 18:50:52,399 | INFO | User: джарвис открой youtube
+2026-07-13 18:50:52,447 | INFO | Открываю YouTube.
+2026-07-13 18:50:59,867 | INFO | User: джарвис открой block
+2026-07-13 18:50:59,867 | INFO | AFC is enabled with max remote calls: 10.
+2026-07-13 18:51:00,811 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-07-13 18:51:00,818 | INFO | AI Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}
+2026-07-13 18:51:07,444 | INFO | User: джарвис открой block
+2026-07-13 18:51:07,444 | INFO | AFC is enabled with max remote calls: 10.
+2026-07-13 18:51:08,234 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-07-13 18:51:08,235 | INFO | AI Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}
+2026-07-13 18:51:16,054 | INFO | User: джарвис открой
+2026-07-13 18:51:16,054 | INFO | AFC is enabled with max remote calls: 10.
+2026-07-13 18:51:17,122 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-07-13 18:51:17,124 | INFO | AI Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements.', 'status': 'NOT_FOUND'}}
